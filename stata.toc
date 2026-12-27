@@ -1,0 +1,3 @@
+v 3
+d Manh Hoang-Ba
+p xtar1 Wooldridge robust test for serial correlation in panel data
